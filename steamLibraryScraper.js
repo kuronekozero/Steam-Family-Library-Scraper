@@ -118,7 +118,7 @@
     let games = [];
     try {
         games = await scrapeViaSteamApi();
-        console.log(`Fetched ${games.length} games instantly via Steam API.`);
+        console.log(`Fetched ${games.length} games.`);
     } catch (err) {
         console.warn('API fetch unavailable, falling back to DOM scan:', err.message);
         games = await scrapeViaDomFallback();
